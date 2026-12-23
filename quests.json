@@ -12305,6 +12305,930 @@
         "es": "Desenreda todos los cables de un cajón, etiqueta qué carga cada uno y tira los que no cargan nada.",
         "pt": "Desembaraça todos os cabos de uma gaveta, identifica o que cada um carrega e deita fora os que não carregam nada."
       }
+    },
+    {
+      "id": "e078",
+      "category": "exploration",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "The Scenic Loop",
+        "cs": "Vyhlídkový okruh",
+        "sk": "Vyhliadkový okruh",
+        "de": "Die schöne Runde",
+        "es": "La ruta panorámica",
+        "pt": "O percurso panorâmico"
+      },
+      "description": {
+        "en": "Take a 30-minute walk somewhere new. Keep going until you finish the loop.",
+        "cs": "Vydej se na 30minutovou procházku někam, kde to neznáš. Pokračuj, dokud neobejdeš celý okruh.",
+        "sk": "Vyber sa na 30-minútovú prechádzku niekam, kde to nepoznáš. Pokračuj, kým neprejdeš celý okruh.",
+        "de": "Mach einen 30-minütigen Spaziergang an einem neuen Ort. Geh weiter, bis du die Runde geschafft hast.",
+        "es": "Da un paseo de 30 minutos por un sitio nuevo. Sigue hasta completar el recorrido.",
+        "pt": "Faz uma caminhada de 30 minutos por um sítio novo. Continua até completares o percurso."
+      }
+    },
+    {
+      "id": "e079",
+      "category": "exploration",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "Two Hours Out",
+        "cs": "Dvě hodiny na cestě",
+        "sk": "Dve hodiny na cestách",
+        "de": "Zwei Stunden unterwegs",
+        "es": "Dos horas de ruta",
+        "pt": "Duas horas a caminho"
+      },
+      "description": {
+        "en": "Plan a walking route that takes about two hours. Bring water, take the scenic way, and finish on foot.",
+        "cs": "Naplánuj si pěší trasu zhruba na dvě hodiny. Vezmi si vodu, vydej se hezčí cestou a dojdi ji celou pěšky.",
+        "sk": "Naplánuj si pešiu trasu približne na dve hodiny. Vezmi si vodu, vyber si krajšiu cestu a prejdi ju celú pešo.",
+        "de": "Plane eine etwa zweistündige Wanderung. Nimm Wasser mit, wähle den schönen Weg und geh die ganze Strecke zu Fuß.",
+        "es": "Planea una ruta a pie de unas dos horas. Lleva agua, elige el camino más bonito y termínala andando.",
+        "pt": "Planeia um percurso a pé de cerca de duas horas. Leva água, escolhe o caminho mais bonito e completa-o a pé."
+      }
+    },
+    {
+      "id": "e080",
+      "category": "exploration",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "The Long Way Home",
+        "cs": "Dlouhá cesta domů",
+        "sk": "Dlhá cesta domov",
+        "de": "Der lange Heimweg",
+        "es": "El largo camino a casa",
+        "pt": "O longo caminho para casa"
+      },
+      "description": {
+        "en": "Walk 25 km in one day on a legal, well-planned route. Pack water and food, tell someone your plan, and stop if your body says stop.",
+        "cs": "Ujdi za den 25 km po legální a dobře naplánované trase. Vezmi si vodu i jídlo, řekni někomu, kudy půjdeš, a zastav, když ti tělo řekne dost.",
+        "sk": "Prejdi za deň 25 km po legálnej a dobre naplánovanej trase. Zober si vodu aj jedlo, povedz niekomu, kadiaľ pôjdeš, a zastav, keď ti telo povie dosť.",
+        "de": "Geh an einem Tag 25 km auf einer legalen, gut geplanten Route. Nimm Wasser und Essen mit, informiere jemanden über deinen Weg und hör auf, wenn dein Körper Stopp sagt.",
+        "es": "Camina 25 km en un día por una ruta legal y bien planificada. Lleva agua y comida, cuéntale a alguien tu plan y para si tu cuerpo te lo pide.",
+        "pt": "Caminha 25 km num dia por um percurso legal e bem planeado. Leva água e comida, conta o teu plano a alguém e para se o teu corpo pedir."
+      }
+    },
+    {
+      "id": "e081",
+      "category": "exploration",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "The 50K Trek",
+        "cs": "Padesátikilometrová túra",
+        "sk": "Päťdesiatkilometrový pochod",
+        "de": "Die 50-Kilometer-Tour",
+        "es": "La travesía de 50 km",
+        "pt": "A caminhada de 50 km"
+      },
+      "description": {
+        "en": "Complete a 50 km hike or organized walking event in daylight, with proper training, supplies, and a support plan. No shortcuts, no pushing through injury.",
+        "cs": "Absolvuj 50km túru nebo organizovanou pěší akci za denního světla, s tréninkem, výbavou a plánem podpory. Nezkracuj si cestu a nechoď přes zranění.",
+        "sk": "Absolvuj 50 km túru alebo organizované pešie podujatie za denného svetla, s tréningom, výbavou a plánom podpory. Neskracuj si cestu a nechoď cez zranenie.",
+        "de": "Absolviere eine 50-km-Wanderung oder einen organisierten Marsch bei Tageslicht, mit Training, Ausrüstung und Unterstützung. Keine Abkürzungen und nicht mit einer Verletzung weitergehen.",
+        "es": "Completa una caminata de 50 km o una marcha organizada de día, con entrenamiento, equipo y apoyo. Nada de atajos ni de seguir con una lesión.",
+        "pt": "Completa uma caminhada de 50 km ou uma marcha organizada durante o dia, com treino, equipamento e apoio. Nada de atalhos nem de continuar com uma lesão."
+      }
+    },
+    {
+      "id": "s095",
+      "category": "social",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "The Long Chat",
+        "cs": "Dlouhý rozhovor",
+        "sk": "Dlhý rozhovor",
+        "de": "Das lange Gespräch",
+        "es": "La charla larga",
+        "pt": "A conversa longa"
+      },
+      "description": {
+        "en": "Have a phone-free, one-hour catch-up with someone you like. Stay curious and let the conversation wander.",
+        "cs": "Dej si s někým, koho máš rád(a), hodinový rozhovor bez telefonu. Zajímej se a nech konverzaci volně plynout.",
+        "sk": "Daj si s niekým, koho máš rád(a), hodinový rozhovor bez telefónu. Zaujímaj sa a nechaj konverzáciu voľne plynúť.",
+        "de": "Verbring eine Stunde ohne Handy mit einem Menschen, den du magst. Bleib neugierig und lass das Gespräch schweifen.",
+        "es": "Pasa una hora charlando sin móvil con alguien que te cae bien. Muestra curiosidad y deja que la conversación fluya.",
+        "pt": "Passa uma hora à conversa, sem telemóvel, com alguém de quem gostas. Mostra curiosidade e deixa a conversa fluir."
+      }
+    },
+    {
+      "id": "s096",
+      "category": "social",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "Host the Hangout",
+        "cs": "Uspořádej setkání",
+        "sk": "Zorganizuj stretnutie",
+        "de": "Organisiere das Treffen",
+        "es": "Organiza la quedada",
+        "pt": "Organiza o encontro"
+      },
+      "description": {
+        "en": "Invite a few people over and keep the hangout going for three hours. Make room for everyone to join in.",
+        "cs": "Pozvi pár lidí a udrž setkání v chodu tři hodiny. Vytvoř prostor, aby se zapojil každý.",
+        "sk": "Pozvi pár ľudí a udrž stretnutie v chode tri hodiny. Vytvor priestor, aby sa zapojil každý.",
+        "de": "Lade ein paar Leute ein und halte das Treffen drei Stunden lang am Laufen. Achte darauf, dass alle mitmachen können.",
+        "es": "Invita a varias personas y mantén la quedada durante tres horas. Haz que todos puedan participar.",
+        "pt": "Convida algumas pessoas e mantém o encontro durante três horas. Cria espaço para toda a gente participar."
+      }
+    },
+    {
+      "id": "s097",
+      "category": "social",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "A Day of Helping",
+        "cs": "Den pomoci",
+        "sk": "Deň pomoci",
+        "de": "Ein Tag zum Helfen",
+        "es": "Un día para ayudar",
+        "pt": "Um dia a ajudar"
+      },
+      "description": {
+        "en": "Volunteer for a full day with a local group. Pace yourself, listen to the organizers, and stick with the work until the agreed finish.",
+        "cs": "Věnuj celý den dobrovolnické práci s místní organizací. Rozlož si síly, poslouchej organizátory a vydrž do domluveného konce.",
+        "sk": "Venuj celý deň dobrovoľníckej práci s miestnou organizáciou. Rozlož si sily, počúvaj organizátorov a vydrž do dohodnutého konca.",
+        "de": "Engagiere dich einen ganzen Tag bei einer lokalen Gruppe. Teile deine Kräfte ein, hör auf die Organisatoren und bleib bis zum vereinbarten Ende.",
+        "es": "Colabora durante todo un día con un grupo local. Administra tus fuerzas, sigue las indicaciones y quédate hasta la hora acordada.",
+        "pt": "Faz voluntariado durante um dia inteiro com um grupo local. Gere o teu esforço, segue as indicações e fica até à hora combinada."
+      }
+    },
+    {
+      "id": "s098",
+      "category": "social",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "The All-Day Reunion",
+        "cs": "Celodenní setkání",
+        "sk": "Celodenné stretnutie",
+        "de": "Das ganztägige Wiedersehen",
+        "es": "La reunión de todo el día",
+        "pt": "O reencontro de dia inteiro"
+      },
+      "description": {
+        "en": "Bring together people from different parts of your life for an all-day, low-key gathering. Plan breaks, food, and a clear end time so everyone can enjoy it.",
+        "cs": "Pozvi na celodenní pohodové setkání lidi z různých období svého života. Naplánuj přestávky, jídlo i jasný konec, aby si ho všichni užili.",
+        "sk": "Pozvi na celodenné pohodové stretnutie ľudí z rôznych období svojho života. Naplánuj prestávky, jedlo aj jasný koniec, aby si ho všetci užili.",
+        "de": "Bring Menschen aus verschiedenen Lebensabschnitten zu einem entspannten ganztägigen Treffen zusammen. Plane Pausen, Essen und ein klares Ende, damit alle es genießen können.",
+        "es": "Reúne durante todo el día, en un plan tranquilo, a personas de distintas etapas de tu vida. Prevé descansos, comida y una hora clara de cierre para que todos lo disfruten.",
+        "pt": "Junta, num encontro descontraído de dia inteiro, pessoas de várias fases da tua vida. Planeia pausas, comida e uma hora clara para terminar, para que todos aproveitem."
+      }
+    },
+    {
+      "id": "m052",
+      "category": "mechanical",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "One Sitting, One Fix",
+        "cs": "Jedno posezení, jedna oprava",
+        "sk": "Jedno posedenie, jedna oprava",
+        "de": "Eine Sitzung, eine Reparatur",
+        "es": "Una sesión, un arreglo",
+        "pt": "Uma sessão, uma reparação"
+      },
+      "description": {
+        "en": "Pick a small fix you have been putting off and stick with it for 30 focused minutes. Finish the job or leave it safely ready for the next step.",
+        "cs": "Vyber si drobnou opravu, kterou odkládáš, a věnuj jí 30 soustředěných minut. Dokonči ji, nebo vše bezpečně připrav na další krok.",
+        "sk": "Vyber si drobnú opravu, ktorú odkladáš, a venuj jej 30 sústredených minút. Dokonči ju alebo všetko bezpečne priprav na ďalší krok.",
+        "de": "Such dir eine kleine Reparatur aus, die du aufgeschoben hast, und arbeite 30 Minuten konzentriert daran. Beende sie oder bereite den nächsten Schritt sicher vor.",
+        "es": "Elige un pequeño arreglo que llevas tiempo posponiendo y dedícale 30 minutos de concentración. Termínalo o déjalo preparado de forma segura para el siguiente paso.",
+        "pt": "Escolhe uma pequena reparação que tens adiado e dedica-lhe 30 minutos de atenção. Termina-a ou deixa o próximo passo preparado em segurança."
+      }
+    },
+    {
+      "id": "m053",
+      "category": "mechanical",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "The Patient Tune-Up",
+        "cs": "Pečlivé seřízení",
+        "sk": "Dôkladné nastavenie",
+        "de": "Die gründliche Wartung",
+        "es": "La puesta a punto paciente",
+        "pt": "A afinação com calma"
+      },
+      "description": {
+        "en": "Spend two hours maintaining a bike, instrument, or household item using its manual. Take your time and check your work as you go.",
+        "cs": "Věnuj dvě hodiny údržbě kola, nástroje nebo domácí věci podle návodu. Nespěchej a průběžně kontroluj, co děláš.",
+        "sk": "Venuj dve hodiny údržbe bicykla, nástroja alebo veci v domácnosti podľa návodu. Neponáhľaj sa a priebežne kontroluj svoju prácu.",
+        "de": "Warte zwei Stunden lang ein Fahrrad, Instrument oder Haushaltsgerät nach Anleitung. Lass dir Zeit und prüfe deine Arbeit zwischendurch.",
+        "es": "Dedica dos horas al mantenimiento de una bicicleta, un instrumento o un objeto doméstico siguiendo su manual. Ve sin prisa y revisa el trabajo sobre la marcha.",
+        "pt": "Dedica duas horas à manutenção de uma bicicleta, instrumento ou objeto doméstico, seguindo o manual. Vai com calma e verifica o trabalho pelo caminho."
+      }
+    },
+    {
+      "id": "m054",
+      "category": "mechanical",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "The Weekend Restore",
+        "cs": "Víkendová renovace",
+        "sk": "Víkendová obnova",
+        "de": "Die Wochenend-Restauration",
+        "es": "La restauración del finde",
+        "pt": "A recuperação de fim de semana"
+      },
+      "description": {
+        "en": "Choose a safe, manageable item and spend a weekend restoring it in stages. Photograph each step, use the right protection, and ask for help with anything beyond your skills.",
+        "cs": "Vyber si bezpečnou a zvládnutelnou věc a věnuj víkend její obnově po etapách. Foť si jednotlivé kroky, používej ochranné pomůcky a s čímkoli nad své síly požádej o pomoc.",
+        "sk": "Vyber si bezpečnú a zvládnuteľnú vec a venuj víkend jej obnove po etapách. Foť si jednotlivé kroky, používaj ochranné pomôcky a pri všetkom nad svoje sily požiadaj o pomoc.",
+        "de": "Such dir einen sicheren, überschaubaren Gegenstand aus und restauriere ihn übers Wochenende in Etappen. Fotografiere jeden Schritt, nutze Schutz und hol dir Hilfe, wenn etwas deine Fähigkeiten übersteigt.",
+        "es": "Elige un objeto manejable y seguro y restáuralo por etapas durante el fin de semana. Fotografía cada paso, usa protección adecuada y pide ayuda si algo supera tus habilidades.",
+        "pt": "Escolhe um objeto seguro e simples de recuperar e restaura-o por etapas ao longo do fim de semana. Fotografa cada passo, usa proteção adequada e pede ajuda se algo ultrapassar as tuas capacidades."
+      }
+    },
+    {
+      "id": "m055",
+      "category": "mechanical",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "The 24-Hour Build",
+        "cs": "Čtyřiadvacetihodinová stavba",
+        "sk": "Dvadsaťštyrihodinová stavba",
+        "de": "Das 24-Stunden-Bauprojekt",
+        "es": "El proyecto de 24 horas",
+        "pt": "O projeto de 24 horas"
+      },
+      "description": {
+        "en": "Build a useful project over a full day, with planned breaks and a realistic parts list. Keep the work safe, and call it done before fatigue makes mistakes likely.",
+        "cs": "Postav během celého dne něco užitečného, s naplánovanými přestávkami a realistickým seznamem dílů. Pracuj bezpečně a skonči dřív, než únava začne vést k chybám.",
+        "sk": "Postav počas celého dňa niečo užitočné, s naplánovanými prestávkami a realistickým zoznamom dielov. Pracuj bezpečne a skonči skôr, než únava začne viesť k chybám.",
+        "de": "Baue an einem ganzen Tag etwas Nützliches, mit geplanten Pausen und einer realistischen Teileliste. Arbeite sicher und hör auf, bevor Müdigkeit zu Fehlern führt.",
+        "es": "Construye algo útil a lo largo de un día, con descansos previstos y una lista realista de piezas. Trabaja con seguridad y termina antes de que el cansancio provoque errores.",
+        "pt": "Constrói algo útil ao longo de um dia, com pausas planeadas e uma lista realista de peças. Trabalha em segurança e termina antes de o cansaço causar erros."
+      }
+    },
+    {
+      "id": "p075",
+      "category": "physical",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "Easy-Pace 30",
+        "cs": "Trinta minutos sem pressa",
+        "sk": "Trinta minutos sem pressa",
+        "de": "30 Minuten im Wohlfühltempo",
+        "es": "30 minutos a tu ritmo",
+        "pt": "30 minutos ao teu ritmo"
+      },
+      "description": {
+        "en": "Move continuously for 30 minutes at a pace where you can still talk. Walk, roll, cycle, or choose any movement that works for you.",
+        "cs": "Hýbej se 30 minut v kuse tempem, při kterém ještě zvládneš mluvit. Jdi, jeď na vozíku, na kole nebo zvol pohyb, který ti vyhovuje.",
+        "sk": "Hýb sa 30 minút vkuse tempom, pri ktorom ešte dokážeš hovoriť. Kráčaj, jazdi na vozíku či bicykli alebo si vyber pohyb, ktorý ti vyhovuje.",
+        "de": "Bewege dich 30 Minuten ohne Pause in einem Tempo, bei dem du noch sprechen kannst. Geh, roll, fahr Rad oder wähle eine Bewegung, die zu dir passt.",
+        "es": "Muévete durante 30 minutos seguidos a un ritmo que te permita hablar. Camina, usa la silla, monta en bici o elige el movimiento que te vaya bien.",
+        "pt": "Move-te durante 30 minutos seguidos a um ritmo que te permita falar. Caminha, usa a cadeira, anda de bicicleta ou escolhe um movimento que te seja confortável."
+      }
+    },
+    {
+      "id": "p076",
+      "category": "physical",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "The Two-Hour Move",
+        "cs": "Dvě hodiny v pohybu",
+        "sk": "Dve hodiny v pohybe",
+        "de": "Zwei Stunden in Bewegung",
+        "es": "Dos horas en movimiento",
+        "pt": "Duas horas em movimento"
+      },
+      "description": {
+        "en": "Spend two hours moving at an easy effort, with breaks whenever you need them. Mix walking, cycling, swimming, or another activity you enjoy.",
+        "cs": "Věnuj dvě hodiny pohybu v lehkém tempu a odpočívej, kdykoli potřebuješ. Střídej chůzi, kolo, plavání nebo jinou oblíbenou aktivitu.",
+        "sk": "Venuj dve hodiny pohybu v ľahkom tempe a oddychuj, kedykoľvek potrebuješ. Striedaj chôdzu, bicykel, plávanie alebo inú obľúbenú aktivitu.",
+        "de": "Bewege dich zwei Stunden lang mit leichter Anstrengung und mach Pausen, wann immer du sie brauchst. Kombiniere Gehen, Radfahren, Schwimmen oder eine andere Aktivität, die dir Spaß macht.",
+        "es": "Dedica dos horas a moverte sin mucho esfuerzo y descansa cuando lo necesites. Combina caminata, bici, natación u otra actividad que disfrutes.",
+        "pt": "Passa duas horas em movimento, sem grande esforço, e faz pausas sempre que precisares. Combina caminhada, bicicleta, natação ou outra atividade de que gostes."
+      }
+    },
+    {
+      "id": "p077",
+      "category": "physical",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "The Half-Day Distance",
+        "cs": "Půldenní výdrž",
+        "sk": "Pol dňa v pohybe",
+        "de": "Die Halbtagestour",
+        "es": "La distancia de medio día",
+        "pt": "A distância de meio dia"
+      },
+      "description": {
+        "en": "Choose a low-impact activity and keep it going for four hours, including planned breaks. Set a comfortable goal, bring supplies, and stop for pain or dizziness.",
+        "cs": "Vyber si nenáročnou aktivitu a věnuj jí čtyři hodiny včetně plánovaných přestávek. Stanov si pohodlný cíl, vezmi si potřebné věci a při bolesti nebo závrati skonči.",
+        "sk": "Vyber si nenáročnú aktivitu a venuj jej štyri hodiny vrátane plánovaných prestávok. Stanov si pohodlný cieľ, vezmi si potrebné veci a pri bolesti alebo závrate skonči.",
+        "de": "Wähle eine gelenkschonende Aktivität und bleib vier Stunden dabei, Pausen inklusive. Setz dir ein machbares Ziel, nimm genug mit und hör bei Schmerzen oder Schwindel auf.",
+        "es": "Elige una actividad de bajo impacto y mantenla durante cuatro horas, con descansos previstos. Ponte una meta cómoda, lleva lo necesario y para si sientes dolor o mareo.",
+        "pt": "Escolhe uma atividade de baixo impacto e mantém-na durante quatro horas, incluindo pausas planeadas. Define um objetivo confortável, leva o que precisas e para se sentires dor ou tonturas."
+      }
+    },
+    {
+      "id": "p078",
+      "category": "physical",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "The Eight-Hour Endurance Day",
+        "cs": "Osmihodinový vytrvalostní den",
+        "sk": "Osemhodinový vytrvalostný deň",
+        "de": "Der achtstündige Ausdauertag",
+        "es": "La jornada de resistencia de ocho horas",
+        "pt": "O dia de resistência de oito horas"
+      },
+      "description": {
+        "en": "Take on an eight-hour, low-impact endurance challenge at a sustainable pace, with food, hydration, rest stops, and a buddy or check-in plan. Stop if anything feels wrong.",
+        "cs": "Pusť se do osmihodinové vytrvalostní výzvy s malou zátěží a udržitelným tempem. Naplánuj jídlo, pití, odpočinek a doprovod nebo kontroly. Při potížích skonči.",
+        "sk": "Pusť sa do osemhodinovej vytrvalostnej výzvy s nízkou záťažou a udržateľným tempom. Naplánuj jedlo, pitie, oddych a sprievod alebo kontroly. Pri ťažkostiach skonči.",
+        "de": "Stell dich einer achtstündigen, gelenkschonenden Ausdaueraufgabe in nachhaltigem Tempo. Plane Essen, Trinken, Pausen und Begleitung oder Check-ins. Hör auf, wenn sich etwas falsch anfühlt.",
+        "es": "Afronta un reto de resistencia de ocho horas y bajo impacto a un ritmo sostenible. Prevé comida, hidratación, descansos y compañía o avisos acordados. Para si algo no va bien.",
+        "pt": "Enfrenta um desafio de resistência de oito horas e baixo impacto, a um ritmo sustentável. Planeia comida, hidratação, pausas e companhia ou contactos combinados. Para se algo não estiver bem."
+      }
+    },
+    {
+      "id": "r056",
+      "category": "random",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "Keep the Streak",
+        "cs": "Udrž sérii",
+        "sk": "Udrž sériu",
+        "de": "Bleib dran",
+        "es": "Mantén la racha",
+        "pt": "Mantém a sequência"
+      },
+      "description": {
+        "en": "Choose one tiny, useful habit and do it for ten minutes every day this week. Keep a simple tally and don’t double up if you miss a day.",
+        "cs": "Vyber si jeden drobný užitečný zvyk a věnuj mu tento týden každý den deset minut. Jednoduše si dny odškrtávej; když nějaký vynecháš, nenahrazuj ho.",
+        "sk": "Vyber si jeden drobný užitočný návyk a venuj mu tento týždeň každý deň desať minút. Jednoducho si dni odškrtávaj; ak nejaký vynecháš, nenahrádzaj ho.",
+        "de": "Such dir eine kleine, nützliche Gewohnheit aus und nimm dir diese Woche jeden Tag zehn Minuten dafür. Zähl einfach mit und hol einen verpassten Tag nicht nach.",
+        "es": "Elige un hábito pequeño y útil y dedícale diez minutos cada día de esta semana. Lleva la cuenta y no intentes compensar un día que te saltes.",
+        "pt": "Escolhe um hábito pequeno e útil e dedica-lhe dez minutos por dia esta semana. Vai apontando os dias e não tentes compensar se falhares algum."
+      }
+    },
+    {
+      "id": "r057",
+      "category": "random",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "The No-Rush Day",
+        "cs": "Den bez spěchu",
+        "sk": "Deň bez zhonu",
+        "de": "Der Tag ohne Eile",
+        "es": "Un día sin prisas",
+        "pt": "Um dia sem pressa"
+      },
+      "description": {
+        "en": "Spend one day doing ordinary tasks at a steady, unhurried pace. Take the stairs or walk when practical, and notice how long you can stay present.",
+        "cs": "Věnuj jeden den běžným činnostem v klidném, rovnoměrném tempu. Kdykoli to jde, jdi pěšky nebo po schodech a všímej si, jak dlouho udržíš pozornost.",
+        "sk": "Venuj jeden deň bežným činnostiam v pokojnom, rovnomernom tempe. Keď sa dá, choď pešo alebo po schodoch a všímaj si, ako dlho udržíš pozornosť.",
+        "de": "Erledige einen Tag lang alltägliche Aufgaben in gleichmäßigem, ruhigem Tempo. Geh, wenn möglich, zu Fuß oder nimm die Treppe und achte darauf, wie lange du aufmerksam bleibst.",
+        "es": "Pasa un día haciendo tus tareas habituales a un ritmo constante y tranquilo. Siempre que puedas, camina o usa las escaleras y fíjate en cuánto tiempo mantienes la atención.",
+        "pt": "Passa um dia a fazer as tarefas habituais a um ritmo constante e tranquilo. Sempre que der, caminha ou usa as escadas e repara em quanto tempo consegues manter a atenção."
+      }
+    },
+    {
+      "id": "r058",
+      "category": "random",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "A Week of Small Wins",
+        "cs": "Týden drobných vítězství",
+        "sk": "Týždeň malých víťazstiev",
+        "de": "Eine Woche kleiner Erfolge",
+        "es": "Una semana de pequeños logros",
+        "pt": "Uma semana de pequenas conquistas"
+      },
+      "description": {
+        "en": "Pick a useful task you usually avoid and work on it for 20 minutes every day for seven days. Keep the sessions manageable and note what changed.",
+        "cs": "Vyber si užitečný úkol, kterému se obvykle vyhýbáš, a sedm dní po sobě na něm pracuj 20 minut denně. Drž jednotlivé bloky zvládnutelné a poznamenej si, co se změnilo.",
+        "sk": "Vyber si užitočnú úlohu, ktorej sa zvyčajne vyhýbaš, a sedem dní po sebe na nej pracuj 20 minút denne. Nech sú jednotlivé bloky zvládnuteľné a poznač si, čo sa zmenilo.",
+        "de": "Such dir eine nützliche Aufgabe aus, die du gern aufschiebst, und arbeite sieben Tage lang täglich 20 Minuten daran. Halte die Einheiten machbar fest und notiere, was sich verändert hat.",
+        "es": "Elige una tarea útil que sueles posponer y dedícale 20 minutos al día durante siete días. Mantén cada sesión asequible y anota qué ha cambiado.",
+        "pt": "Escolhe uma tarefa útil que costumas adiar e dedica-lhe 20 minutos por dia durante sete dias. Mantém cada sessão ao teu alcance e anota o que mudou."
+      }
+    },
+    {
+      "id": "r059",
+      "category": "random",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "The 30-Day Follow-Through",
+        "cs": "Třicet dní důslednosti",
+        "sk": "Tridsať dní vytrvalosti",
+        "de": "30 Tage dranbleiben",
+        "es": "30 días de constancia",
+        "pt": "30 dias de persistência"
+      },
+      "description": {
+        "en": "Choose a realistic personal project and give it 30 focused minutes a day for a month. Track your progress, build in rest days, and adjust the goal if life gets busy.",
+        "cs": "Vyber si realistický osobní projekt a měsíc mu věnuj 30 soustředěných minut denně. Sleduj pokrok, naplánuj volné dny a uprav cíl, když budeš mít moc práce.",
+        "sk": "Vyber si realistický osobný projekt a mesiac mu venuj 30 sústredených minút denne. Sleduj pokrok, naplánuj voľné dni a uprav cieľ, keď budeš mať veľa práce.",
+        "de": "Such dir ein realistisches persönliches Projekt aus und arbeite einen Monat lang täglich 30 Minuten konzentriert daran. Verfolge deinen Fortschritt, plane Ruhetage ein und passe das Ziel an, wenn es im Alltag eng wird.",
+        "es": "Elige un proyecto personal realista y dedícale 30 minutos al día durante un mes. Sigue tu progreso, incluye días de descanso y ajusta la meta si se complica la semana.",
+        "pt": "Escolhe um projeto pessoal realista e dedica-lhe 30 minutos por dia durante um mês. Acompanha o progresso, inclui dias de descanso e ajusta o objetivo se a vida ficar mais agitada."
+      }
+    },
+    {
+      "id": "c074",
+      "category": "culinary",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "The Slow Simmer",
+        "cs": "Pomalé vaření",
+        "sk": "Pomalé varenie",
+        "de": "Sanft köcheln lassen",
+        "es": "A fuego lento",
+        "pt": "Em lume brando"
+      },
+      "description": {
+        "en": "Make a simple dish that needs steady attention for at least an hour. Stay nearby, follow food-safety basics, and enjoy the slow pace.",
+        "cs": "Připrav jednoduché jídlo, kterému se musíš alespoň hodinu věnovat. Zůstaň poblíž, dodržuj zásady bezpečné přípravy jídla a užij si pomalé tempo.",
+        "sk": "Priprav jednoduché jedlo, ktorému sa musíš venovať aspoň hodinu. Zostaň nablízku, dodržuj zásady bezpečnej prípravy jedla a uži si pokojné tempo.",
+        "de": "Bereite ein einfaches Gericht zu, das mindestens eine Stunde Aufmerksamkeit braucht. Bleib in der Nähe, achte auf Lebensmittelsicherheit und genieß das ruhige Tempo.",
+        "es": "Prepara un plato sencillo que requiera atención durante al menos una hora. Quédate cerca, sigue las normas básicas de seguridad alimentaria y disfruta del ritmo pausado.",
+        "pt": "Prepara um prato simples que exija atenção durante pelo menos uma hora. Fica por perto, segue as regras básicas de segurança alimentar e aproveita o ritmo tranquilo."
+      }
+    },
+    {
+      "id": "c075",
+      "category": "culinary",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "The Prep Marathon",
+        "cs": "Přípravný maraton",
+        "sk": "Prípravný maratón",
+        "de": "Der Küchenmarathon",
+        "es": "El maratón de preparación",
+        "pt": "A maratona da preparação"
+      },
+      "description": {
+        "en": "Spend an afternoon preparing three meals from scratch. Work in a sensible order, clean as you go, and save portions for later.",
+        "cs": "Věnuj jedno odpoledne přípravě tří jídel od základu. Postupuj rozumně, průběžně uklízej a část porcí si nech na později.",
+        "sk": "Venuj jedno popoludnie príprave troch jedál od základu. Postupuj rozumne, priebežne upratuj a časť porcií si nech na neskôr.",
+        "de": "Bereite an einem Nachmittag drei Mahlzeiten von Grund auf zu. Geh sinnvoll vor, räum nebenbei auf und heb Portionen für später auf.",
+        "es": "Dedica una tarde a preparar tres comidas desde cero. Organízate, limpia sobre la marcha y guarda algunas raciones para después.",
+        "pt": "Dedica uma tarde a preparar três refeições de raiz. Organiza-te, vai limpando e guarda algumas doses para mais tarde."
+      }
+    },
+    {
+      "id": "c076",
+      "category": "culinary",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "The Eight-Hour Kitchen",
+        "cs": "Osmihodinová kuchyně",
+        "sk": "Osemhodinová kuchyňa",
+        "de": "Acht Stunden in der Küche",
+        "es": "Ocho horas en la cocina",
+        "pt": "Oito horas na cozinha"
+      },
+      "description": {
+        "en": "Prepare a multi-course meal over one day, from planning through cleanup. Take breaks, keep raw and cooked foods separate, and invite someone to share the result.",
+        "cs": "Připrav během jednoho dne několikachodové jídlo, od plánování až po úklid. Dělej si přestávky, odděluj syrové a hotové potraviny a pozvi někoho ke stolu.",
+        "sk": "Priprav počas jedného dňa viacchodové jedlo, od plánovania až po upratovanie. Rob si prestávky, oddeľuj surové a hotové potraviny a pozvi niekoho k stolu.",
+        "de": "Bereite an einem Tag ein mehrgängiges Essen zu – von der Planung bis zum Aufräumen. Mach Pausen, trenne rohe und gegarte Lebensmittel und lade jemanden zum Essen ein.",
+        "es": "Prepara una comida de varios platos en un día, desde la planificación hasta la limpieza. Descansa, separa los alimentos crudos de los cocinados e invita a alguien a compartirla.",
+        "pt": "Prepara uma refeição de vários pratos num dia, do planeamento à limpeza. Faz pausas, separa alimentos crus dos cozinhados e convida alguém para partilhar o resultado."
+      }
+    },
+    {
+      "id": "c077",
+      "category": "culinary",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "The All-Day Bake",
+        "cs": "Pečení na 24 hodin",
+        "sk": "Pečenie de 24 hodín",
+        "de": "24 Stunden backen",
+        "es": "El reto de hornear todo el día",
+        "pt": "O desafio de um dia a fazer bolos"
+      },
+      "description": {
+        "en": "Plan and make a generous spread of baked goods throughout the day, with proper rest and kitchen safety. Share it with friends or a community group; don’t stay up all night to finish.",
+        "cs": "Naplánuj a během dne upeč pořádnou várku dobrot, s odpočinkem a bezpečným provozem kuchyně. Poděl se s přáteli nebo místní skupinou; kvůli dokončení neponocuj.",
+        "sk": "Naplánuj a počas dňa upeč poriadnu várku dobrôt, s oddychom a bezpečnou prevádzkou kuchyne. Podeľ sa s priateľmi alebo miestnou skupinou; kvôli dokončeniu neponocuj.",
+        "de": "Plane und backe über einen ganzen Tag eine großzügige Auswahl an Gebäck, mit genügend Pausen und sicherem Arbeiten. Teile alles mit Freunden oder einer Gruppe vor Ort; bleib dafür nicht die ganze Nacht wach.",
+        "es": "Planifica y prepara una buena variedad de dulces a lo largo de un día, descansando y con seguridad en la cocina. Compártelos con amigos o un grupo local; no pases la noche en vela para terminar.",
+        "pt": "Planeia e prepara uma boa variedade de bolos ao longo de um dia, com descanso e segurança na cozinha. Partilha-os com amigos ou um grupo local; não passes a noite acordado para terminar."
+      }
+    },
+    {
+      "id": "cr075",
+      "category": "creative",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "Ten-Minute Sketch Streak",
+        "cs": "Série deseti minut kreslení",
+        "sk": "Séria desiatich minút kreslenia",
+        "de": "Die Zehn-Minuten-Zeichenserie",
+        "es": "Racha de dibujo de diez minutos",
+        "pt": "Sequência de desenho de dez minutos"
+      },
+      "description": {
+        "en": "Draw for ten minutes a day for one week. Use the same notebook, keep every page, and let the streak matter more than the result.",
+        "cs": "Kresli týden každý den deset minut. Používej stejný skicák, schovávej si každou stránku a važ si série víc než výsledku.",
+        "sk": "Kresli týždeň každý deň desať minút. Používaj ten istý skicár, odkladaj si každú stranu a váž si sériu viac než výsledku.",
+        "de": "Zeichne eine Woche lang jeden Tag zehn Minuten. Nutze dasselbe Skizzenbuch, behalte jede Seite und lass die Serie wichtiger sein als das Ergebnis.",
+        "es": "Dibuja diez minutos al día durante una semana. Usa el mismo cuaderno, guarda cada página y valora más la constancia que el resultado.",
+        "pt": "Desenha dez minutos por dia durante uma semana. Usa o mesmo caderno, guarda todas as páginas e dá mais valor à sequência do que ao resultado."
+      }
+    },
+    {
+      "id": "cr076",
+      "category": "creative",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "The Three-Hour Make",
+        "cs": "Tříhodinová tvorba",
+        "sk": "Trojhodinová tvorba",
+        "de": "Drei Stunden kreativ",
+        "es": "Tres horas de creación",
+        "pt": "Três horas a criar"
+      },
+      "description": {
+        "en": "Set aside three hours to make one thing from start to finish. Take short breaks, stay with the idea, and show someone the finished piece.",
+        "cs": "Vyhraď si tři hodiny na vytvoření jedné věci od začátku do konce. Dělej krátké přestávky, drž se nápadu a hotové dílo někomu ukaž.",
+        "sk": "Vyhraď si tri hodiny na vytvorenie jednej veci od začiatku do konca. Rob si krátke prestávky, drž sa nápadu a hotové dielo niekomu ukáž.",
+        "de": "Nimm dir drei Stunden Zeit, um ein Werk von Anfang bis Ende zu gestalten. Mach kurze Pausen, bleib bei deiner Idee und zeig jemandem das fertige Stück.",
+        "es": "Reserva tres horas para crear algo de principio a fin. Haz pausas breves, sigue con tu idea y enséñale el resultado a alguien.",
+        "pt": "Reserva três horas para criar algo do princípio ao fim. Faz pausas curtas, mantém-te fiel à ideia e mostra o resultado a alguém."
+      }
+    },
+    {
+      "id": "cr077",
+      "category": "creative",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "The Seven-Day Finish",
+        "cs": "Dokonči to za sedm dní",
+        "sk": "Dokonči to za sedem dní",
+        "de": "In sieben Tagen fertig",
+        "es": "Termínalo en siete días",
+        "pt": "Conclui em sete dias"
+      },
+      "description": {
+        "en": "Choose a creative project you can realistically finish and work on it for an hour a day this week. Leave room for rest and share the finished result.",
+        "cs": "Vyber si tvůrčí projekt, který můžeš reálně dokončit, a tento týden na něm pracuj hodinu denně. Nech si prostor na odpočinek a hotový výsledek sdílej.",
+        "sk": "Vyber si tvorivý projekt, ktorý môžeš reálne dokončiť, a tento týždeň na ňom pracuj hodinu denne. Nechaj si priestor na oddych a hotový výsledok zdieľaj.",
+        "de": "Such dir ein kreatives Projekt aus, das du realistisch abschließen kannst, und arbeite diese Woche täglich eine Stunde daran. Plane Erholung ein und teile das fertige Ergebnis.",
+        "es": "Elige un proyecto creativo que puedas terminar de forma realista y trabaja en él una hora al día esta semana. Reserva tiempo para descansar y comparte el resultado final.",
+        "pt": "Escolhe um projeto criativo que consigas terminar de forma realista e trabalha nele uma hora por dia esta semana. Reserva tempo para descansar e partilha o resultado final."
+      }
+    },
+    {
+      "id": "cr078",
+      "category": "creative",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "The 24-Hour Creation",
+        "cs": "Tvorba za 24 hodin",
+        "sk": "Tvorba za 24 hodín",
+        "de": "24 Stunden kreativ",
+        "es": "Creación en 24 horas",
+        "pt": "Criação em 24 horas"
+      },
+      "description": {
+        "en": "Make a complete creative work in one day: a short film, mini-comic, song, or small exhibition. Schedule breaks, get some sleep, and share it when it’s ready.",
+        "cs": "Vytvoř za jeden den hotové dílo: krátký film, komiks, píseň nebo malou výstavu. Naplánuj si přestávky, vyspi se a sdílej ho, až bude připravené.",
+        "sk": "Vytvor za jeden deň hotové dielo: krátky film, komiks, pieseň alebo malú výstavu. Naplánuj si prestávky, vyspi sa a zdieľaj ho, keď bude pripravené.",
+        "de": "Schaffe an einem Tag ein fertiges Werk: einen Kurzfilm, Mini-Comic, Song oder eine kleine Ausstellung. Plane Pausen ein, schlaf ausreichend und zeig es, wenn es fertig ist.",
+        "es": "Crea una obra completa en un día: un cortometraje, un mini cómic, una canción o una pequeña exposición. Planifica descansos, duerme y compártela cuando esté lista.",
+        "pt": "Cria uma obra completa num dia: uma curta-metragem, uma mini banda desenhada, uma canção ou uma pequena exposição. Planeia pausas, dorme o suficiente e partilha-a quando estiver pronta."
+      }
+    },
+    {
+      "id": "p079",
+      "category": "physical",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "Your First 5K",
+        "cs": "Tvých prvních 5 km",
+        "sk": "Tvojich prvých 5 km",
+        "de": "Deine ersten 5 km",
+        "es": "Tus primeros 5 km",
+        "pt": "Os teus primeiros 5 km"
+      },
+      "description": {
+        "en": "Build up at your own pace, then complete a 5K run, walk, or wheelchair race. A local event is great; a measured route with a friend counts too.",
+        "cs": "Připravuj se vlastním tempem a pak zvládni běh, chůzi nebo závod na vozíku na 5 km. Skvělý je místní závod, ale počítá se i změřená trasa s kamarádem.",
+        "sk": "Pripravuj sa vlastným tempom a potom zvládni beh, chôdzu alebo preteky na vozíku na 5 km. Skvelé sú miestne preteky, no počíta sa aj odmeraná trasa s kamarátom.",
+        "de": "Steigere dich in deinem Tempo und absolviere dann einen 5-km-Lauf, Geh-Wettbewerb oder Rollstuhl-Wettkampf. Ein lokales Event ist ideal, aber auch eine vermessene Strecke mit einer Begleitperson zählt.",
+        "es": "Prepárate a tu ritmo y completa una carrera de 5 km corriendo, caminando o en silla de ruedas. Una prueba local viene genial, pero también vale una ruta medida con alguien.",
+        "pt": "Prepara-te ao teu ritmo e completa uma prova de 5 km a correr, a caminhar ou em cadeira de rodas. Uma prova local é ótima, mas também conta um percurso medido com companhia."
+      }
+    },
+    {
+      "id": "p080",
+      "category": "physical",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "HYROX First Timer",
+        "cs": "HYROX poprvé",
+        "sk": "HYROX po prvýkrát",
+        "de": "HYROX zum ersten Mal",
+        "es": "Tu primer HYROX",
+        "pt": "HYROX pela primeira vez"
+      },
+      "description": {
+        "en": "Pick a HYROX event or a scaled HYROX-style session. Follow a sensible training plan, practice the run-and-station format, and finish at a pace you can sustain.",
+        "cs": "Vyber si závod HYROX nebo upravený trénink ve stylu HYROX. Drž se rozumného plánu, natrénuj střídání běhu a stanovišť a dokonči výzvu udržitelným tempem.",
+        "sk": "Vyber si preteky HYROX alebo upravený tréning v štýle HYROX. Drž sa rozumného plánu, natrénuj striedanie behu a stanovíšť a dokonči výzvu udržateľným tempom.",
+        "de": "Such dir ein HYROX-Event oder eine angepasste HYROX-Trainingseinheit aus. Folge einem vernünftigen Trainingsplan, übe den Wechsel zwischen Laufen und Stationen und teile deine Kräfte ein.",
+        "es": "Elige una prueba HYROX o una sesión adaptada al estilo HYROX. Sigue un plan razonable, practica la alternancia entre carrera y estaciones y termina a un ritmo sostenible.",
+        "pt": "Escolhe uma prova HYROX ou uma sessão adaptada ao formato HYROX. Segue um plano de treino sensato, pratica a alternância entre corrida e estações e termina a um ritmo sustentável."
+      }
+    },
+    {
+      "id": "p081",
+      "category": "physical",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "Earn the Long-Distance Finish",
+        "cs": "Cíl na dlouhé trati",
+        "sk": "Cieľ na dlhej trati",
+        "de": "Das Langstrecken-Ziel",
+        "es": "La meta de larga distancia",
+        "pt": "A meta de longa distância"
+      },
+      "description": {
+        "en": "Choose a marathon or an Ironman 70.3 and train for it with a structured plan. Finish an organized event, with enough preparation, support, and recovery time.",
+        "cs": "Vyber si maraton nebo Ironman 70.3 a připravuj se podle strukturovaného plánu. Dokonči oficiální závod s dostatečnou přípravou, podporou a časem na regeneraci.",
+        "sk": "Vyber si maratón alebo Ironman 70.3 a pripravuj sa podľa štruktúrovaného plánu. Dokonči oficiálne preteky s dostatočnou prípravou, podporou a časom na regeneráciu.",
+        "de": "Wähle einen Marathon oder einen Ironman 70.3 und bereite dich mit einem strukturierten Plan darauf vor. Beende ein offizielles Event mit ausreichender Vorbereitung, Unterstützung und Erholungszeit.",
+        "es": "Elige un maratón o un Ironman 70.3 y prepárate con un plan estructurado. Termina una prueba oficial con preparación suficiente, apoyo y tiempo para recuperarte.",
+        "pt": "Escolhe uma maratona ou um Ironman 70.3 e prepara-te com um plano estruturado. Conclui uma prova oficial com preparação suficiente, apoio e tempo para recuperar."
+      }
+    },
+    {
+      "id": "p082",
+      "category": "physical",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "The 48-Hour Ultra",
+        "cs": "Ultrazávod na 48 hodin",
+        "sk": "Ultrabeh na 48 hodín",
+        "de": "Das 48-Stunden-Ultra",
+        "es": "El ultra de 48 horas",
+        "pt": "O ultra de 48 horas"
+      },
+      "description": {
+        "en": "Enter a sanctioned 48-hour ultra-endurance event, such as a Spartan-style obstacle race. Build up over time, follow the event rules, arrange crew support, and stop if your health is at risk.",
+        "cs": "Přihlas se na oficiální 48hodinový ultravytrvalostní závod, třeba překážkový závod ve stylu Spartan. Trénuj postupně, dodržuj pravidla, zajisti si podporu týmu a skonči, pokud bude ohrožené tvoje zdraví.",
+        "sk": "Prihlás sa na oficiálne 48-hodinové ultravytrvalostné preteky, napríklad prekážkové preteky v štýle Spartan. Trénuj postupne, dodržuj pravidlá, zaisti si podporu tímu a skonči, ak bude ohrozené tvoje zdravie.",
+        "de": "Melde dich für ein offizielles 48-Stunden-Ultra-Ausdauer-Event an, etwa einen Hindernislauf im Spartan-Stil. Steigere dein Training schrittweise, halte dich an die Regeln, organisiere Crew-Unterstützung und hör auf, wenn deine Gesundheit gefährdet ist.",
+        "es": "Inscríbete en una prueba oficial de ultraresistencia de 48 horas, como una carrera de obstáculos al estilo Spartan. Progresa poco a poco, sigue las reglas, organiza apoyo de equipo y para si tu salud corre peligro.",
+        "pt": "Inscreve-te numa prova oficial de ultra-resistência de 48 horas, como uma corrida de obstáculos ao estilo Spartan. Aumenta a preparação gradualmente, segue as regras, organiza apoio da equipa e para se a tua saúde estiver em risco."
+      }
+    },
+    {
+      "id": "p083",
+      "category": "physical",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "The One-Mile Week",
+        "cs": "Týden s jednou mílí denně",
+        "sk": "Týždeň s jednou míľou denne",
+        "de": "Die Ein-Meilen-Woche",
+        "es": "La semana de la milla",
+        "pt": "A semana da milha"
+      },
+      "description": {
+        "en": "Cover one mile (1.6 km) at an easy pace every day for seven days. Run, walk, or mix both. Keep it comfortable and don’t make up a missed day.",
+        "cs": "Každý den po dobu sedmi dnů uběhni nebo ujdi jednu míli (1,6 km) v pohodovém tempu. Klidně běh a chůzi střídej. Drž se v pohodě a vynechaný den nenahrazuj.",
+        "sk": "Každý deň počas siedmich dní zabehni alebo prejdi jednu míľu (1,6 km) v pohodlnom tempe. Beh a chôdzu môžeš striedať. Neprepínaj sa a vynechaný deň nenahrádzaj.",
+        "de": "Lege sieben Tage lang jeden Tag eine Meile (1,6 km) in lockerem Tempo zurück. Lauf, geh oder kombiniere beides. Bleib entspannt und hol einen verpassten Tag nicht nach.",
+        "es": "Recorre una milla (1,6 km) a ritmo suave cada día durante siete días. Corre, camina o combina ambas cosas. Ve con calma y no recuperes un día que te saltes.",
+        "pt": "Percorre uma milha (1,6 km) a um ritmo tranquilo todos os dias durante sete dias. Corre, caminha ou combina os dois. Vai com calma e não compenses um dia que faltes."
+      }
+    },
+    {
+      "id": "p084",
+      "category": "physical",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "Three Easy Sessions",
+        "cs": "Tři pohodové tréninky",
+        "sk": "Tri pohodové tréningy",
+        "de": "Drei lockere Einheiten",
+        "es": "Tres sesiones suaves",
+        "pt": "Três sessões tranquilas"
+      },
+      "description": {
+        "en": "Fit in three 20-minute easy run-walk sessions this week, with a rest day between them. Finish each one feeling like you could keep going.",
+        "cs": "Tento týden zvládni tři dvacetiminutové tréninky s během a chůzí v lehkém tempu. Mezi nimi si dej den volna a skonči s pocitem, že bys mohl(a) pokračovat.",
+        "sk": "Tento týždeň absolvuj tri 20-minútové tréningy s behom a chôdzou v ľahkom tempe. Medzi nimi si daj deň voľna a skonči s pocitom, že by si mohol/mohla pokračovať.",
+        "de": "Schaff diese Woche drei lockere 20-minütige Lauf-Geh-Einheiten, mit je einem Ruhetag dazwischen. Hör jedes Mal mit dem Gefühl auf, noch weitermachen zu können.",
+        "es": "Completa tres sesiones suaves de 20 minutos alternando carrera y caminata esta semana, con un día de descanso entre ellas. Termina cada una sintiendo que podrías continuar.",
+        "pt": "Faz três sessões tranquilas de 20 minutos a alternar corrida e caminhada esta semana, com um dia de descanso entre elas. Termina cada uma a sentir que ainda podias continuar."
+      }
+    },
+    {
+      "id": "p085",
+      "category": "physical",
+      "difficulty": "funAndSafe",
+      "title": {
+        "en": "The Steady Hour",
+        "cs": "Hodina v klidném tempu",
+        "sk": "Hodina v pokojnom tempe",
+        "de": "Die ruhige Stunde",
+        "es": "La hora constante",
+        "pt": "A hora tranquila"
+      },
+      "description": {
+        "en": "Build up to 60 minutes of steady, easy aerobic movement. Choose a run-walk, bike ride, swim, or another activity you can sustain while still talking.",
+        "cs": "Postupně se dostaň k 60 minutám vytrvalostního pohybu v lehkém tempu. Zvol běh s chůzí, jízdu na kole, plavání nebo jinou aktivitu, při které zvládneš mluvit.",
+        "sk": "Postupne sa dostaň k 60 minútam vytrvalostného pohybu v ľahkom tempe. Vyber si beh s chôdzou, jazdu na bicykli, plávanie alebo inú aktivitu, pri ktorej dokážeš hovoriť.",
+        "de": "Steigere dich auf 60 Minuten gleichmäßige, lockere Ausdauerbewegung. Wähle Lauf-Geh-Training, Radfahren, Schwimmen oder etwas anderes, bei dem du noch sprechen kannst.",
+        "es": "Progresa hasta completar 60 minutos de actividad aeróbica suave y constante. Elige carrera y caminata, bici, natación u otra actividad que te permita hablar.",
+        "pt": "Aumenta gradualmente até fazer 60 minutos de atividade aeróbica contínua e leve. Escolhe corrida e caminhada, bicicleta, natação ou outra atividade que te permita conversar."
+      }
+    },
+    {
+      "id": "p086",
+      "category": "physical",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "The First 10K",
+        "cs": "Prvních 10 km",
+        "sk": "Prvých 10 km",
+        "de": "Die ersten 10 km",
+        "es": "Tus primeros 10 km",
+        "pt": "Os teus primeiros 10 km"
+      },
+      "description": {
+        "en": "Choose an organized 10K or a measured route and train for it with a gradual plan. Cover the full distance at your own pace; running and walking both count.",
+        "cs": "Vyber si organizovaný závod na 10 km nebo změřenou trasu a připravuj se postupně podle plánu. Zvládni celou vzdálenost vlastním tempem; běh i chůze se počítají.",
+        "sk": "Vyber si organizované preteky na 10 km alebo odmeranú trasu a pripravuj sa postupne podľa plánu. Prejdi celú vzdialenosť vlastným tempom; beh aj chôdza sa počítajú.",
+        "de": "Such dir einen organisierten 10-km-Lauf oder eine vermessene Strecke und trainiere schrittweise mit einem Plan. Schaff die ganze Distanz in deinem Tempo; Laufen und Gehen zählen.",
+        "es": "Elige una carrera organizada de 10 km o una ruta medida y prepárate poco a poco con un plan. Completa toda la distancia a tu ritmo; correr y caminar cuentan.",
+        "pt": "Escolhe uma prova organizada de 10 km ou um percurso medido e prepara-te gradualmente com um plano. Completa toda a distância ao teu ritmo; correr e caminhar contam."
+      }
+    },
+    {
+      "id": "p087",
+      "category": "physical",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "The 90-Minute Long Run",
+        "cs": "Devadesátiminutový dlouhý běh",
+        "sk": "Deväťdesiatminútový dlhý beh",
+        "de": "Der 90-Minuten-Lauf",
+        "es": "La tirada larga de 90 minutos",
+        "pt": "A corrida longa de 90 minutos"
+      },
+      "description": {
+        "en": "Work up to a 90-minute easy long run, with walk breaks if you need them. Bring water, choose a familiar route, and keep the effort conversational.",
+        "cs": "Postupně se připrav na 90minutový dlouhý běh v lehkém tempu; podle potřeby zařaď chůzi. Vezmi si vodu, zvol známou trasu a běž tak, abys mohl(a) mluvit.",
+        "sk": "Postupne sa priprav na 90-minútový dlhý beh v ľahkom tempe; podľa potreby zaraď chôdzu. Vezmi si vodu, vyber známu trasu a bež tak, aby si dokázal/dokázala hovoriť.",
+        "de": "Arbeite dich zu einem 90-minütigen lockeren langen Lauf vor, mit Gehpausen, wenn nötig. Nimm Wasser mit, wähle eine vertraute Strecke und halte das Tempo gesprächstauglich.",
+        "es": "Prepárate poco a poco para una tirada larga de 90 minutos a ritmo suave, con pausas caminando si las necesitas. Lleva agua, elige una ruta conocida y mantén un ritmo que te permita hablar.",
+        "pt": "Prepara-te gradualmente para uma corrida longa de 90 minutos a ritmo tranquilo, com pausas a caminhar se precisares. Leva água, escolhe um percurso conhecido e mantém um ritmo que te permita conversar."
+      }
+    },
+    {
+      "id": "p088",
+      "category": "physical",
+      "difficulty": "mildlyInconvenient",
+      "title": {
+        "en": "The Boxing Engine",
+        "cs": "Boxerská výdrž",
+        "sk": "Boxerská výdrž",
+        "de": "Die Box-Ausdauer",
+        "es": "Resistencia de boxeo",
+        "pt": "Resistência de boxe"
+      },
+      "description": {
+        "en": "With a qualified coach, complete eight 3-minute rounds on pads or a heavy bag, with easy recovery between rounds. Keep the focus on steady technique, not power.",
+        "cs": "Pod dohledem kvalifikovaného trenéra zvládni osm tříminutových kol na lapách nebo pytli a mezi koly lehce odpočívej. Soustřeď se na plynulou techniku, ne na sílu úderů.",
+        "sk": "Pod dohľadom kvalifikovaného trénera zvládni osem 3-minútových kôl na lapách alebo vreci a medzi kolami si ľahko oddýchni. Sústreď sa na plynulú techniku, nie na silu úderov.",
+        "de": "Absolviere mit einer qualifizierten Trainerin oder einem qualifizierten Trainer acht Runden à drei Minuten an Pratzen oder Sandsack, mit lockerer Erholung dazwischen. Achte auf saubere Technik statt Schlagkraft.",
+        "es": "Con un entrenador cualificado, completa ocho asaltos de tres minutos con manoplas o saco, descansando suavemente entre ellos. Prioriza una técnica constante, no la potencia.",
+        "pt": "Com um treinador qualificado, completa oito rounds de três minutos com manoplas ou no saco, recuperando com calma entre eles. Dá prioridade a uma técnica constante, não à força."
+      }
+    },
+    {
+      "id": "p089",
+      "category": "physical",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "10K for 10 Days",
+        "cs": "10 km po 10 dní",
+        "sk": "10 km počas 10 dní",
+        "de": "10 km an 10 Tagen",
+        "es": "10 km durante 10 días",
+        "pt": "10 km durante 10 dias"
+      },
+      "description": {
+        "en": "Run 10 km on each of ten consecutive days. Take this on only if you already handle regular distance running; keep every run easy, plan recovery, and stop if pain develops.",
+        "cs": "Po deset dní za sebou uběhni každý den 10 km. Pusť se do toho jen tehdy, pokud už pravidelně běháš delší trasy. Běž lehce, plánuj regeneraci a při bolesti skonči.",
+        "sk": "Počas desiatich dní za sebou zabehni každý deň 10 km. Pusť sa do toho iba vtedy, ak už pravidelne behávaš dlhšie trasy. Bež ľahko, plánuj regeneráciu a pri bolesti skonči.",
+        "de": "Lauf an zehn Tagen hintereinander jeden Tag 10 km. Wage das nur, wenn du bereits regelmäßig längere Strecken läufst. Lauf locker, plane Erholung ein und hör bei Schmerzen auf.",
+        "es": "Corre 10 km cada día durante diez días seguidos. Inténtalo solo si ya corres distancias largas con regularidad; ve suave, planifica la recuperación y para si aparece dolor.",
+        "pt": "Corre 10 km por dia durante dez dias seguidos. Só aceites o desafio se já costumas correr distâncias maiores; mantém um ritmo leve, planeia a recuperação e para se sentires dor."
+      }
+    },
+    {
+      "id": "p090",
+      "category": "physical",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "Half-Marathon Finish",
+        "cs": "Dokonči půlmaraton",
+        "sk": "Dokonči polmaratón",
+        "de": "Halbmarathon-Finish",
+        "es": "Meta de medio maratón",
+        "pt": "Meta da meia maratona"
+      },
+      "description": {
+        "en": "Train for a half marathon with a gradual plan, then complete the 21.1 km distance at an effort you can sustain. Celebrate the finish, not the clock.",
+        "cs": "Připravuj se na půlmaraton postupně podle plánu a pak zvládni 21,1 km tempem, které udržíš. Oslav cíl, ne čas.",
+        "sk": "Pripravuj sa na polmaratón postupne podľa plánu a potom zvládni 21,1 km tempom, ktoré udržíš. Osláv cieľ, nie čas.",
+        "de": "Trainiere mit einem schrittweisen Plan für einen Halbmarathon und bewältige dann die 21,1 km in einem nachhaltigen Tempo. Feier das Ziel, nicht die Zeit.",
+        "es": "Prepárate para una media maratón con un plan progresivo y completa los 21,1 km a un ritmo sostenible. Celebra llegar a la meta, no el tiempo.",
+        "pt": "Prepara-te para uma meia maratona com um plano gradual e completa os 21,1 km a um ritmo sustentável. Celebra a chegada, não o tempo."
+      }
+    },
+    {
+      "id": "p091",
+      "category": "physical",
+      "difficulty": "probablyShouldnt",
+      "title": {
+        "en": "Twelve-Round Fight Camp",
+        "cs": "Dvanáct kol v gymu",
+        "sk": "Dvanásť kôl v gyme",
+        "de": "Zwölf Runden im Gym",
+        "es": "Entrenamiento de doce asaltos",
+        "pt": "Treino de doze rounds"
+      },
+      "description": {
+        "en": "Under a coach’s supervision, complete twelve 3-minute rounds of bag or pad work with controlled rest. No hard sparring: keep it technical, steady, and safe.",
+        "cs": "Pod dohledem trenéra zvládni dvanáct tříminutových kol na pytli nebo lapách s kontrolovaným odpočinkem. Bez tvrdého sparingu: drž se techniky, rovnoměrného tempa a bezpečí.",
+        "sk": "Pod dohľadom trénera zvládni dvanásť 3-minútových kôl na vreci alebo lapách s kontrolovaným oddychom. Bez tvrdého sparingu: sústreď sa na techniku, rovnomerné tempo a bezpečnosť.",
+        "de": "Absolviere unter Aufsicht eines Trainers zwölf Runden à drei Minuten am Sandsack oder an Pratzen, mit kontrollierten Pausen. Kein hartes Sparring: Technik, gleichmäßiges Tempo und Sicherheit stehen im Vordergrund.",
+        "es": "Con la supervisión de un entrenador, completa doce asaltos de tres minutos con saco o manoplas y descansos controlados. Sin sparring duro: céntrate en la técnica, un ritmo constante y la seguridad.",
+        "pt": "Sob supervisão de um treinador, completa doze rounds de três minutos com saco ou manoplas e descansos controlados. Sem sparring intenso: dá prioridade à técnica, a um ritmo constante e à segurança."
+      }
+    },
+    {
+      "id": "p092",
+      "category": "physical",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "Full-Distance Ironman",
+        "cs": "Ironman na celé trati",
+        "sk": "Ironman na celej trati",
+        "de": "Ironman über die volle Distanz",
+        "es": "Ironman de distancia completa",
+        "pt": "Ironman de distância completa"
+      },
+      "description": {
+        "en": "Finish a full-distance triathlon after a long, structured build-up. Follow qualified coaching, plan nutrition and support, and respect the event’s cutoffs and safety rules.",
+        "cs": "Po dlouhodobé a strukturované přípravě dokonči triatlon na plné distanci. Trénuj s kvalifikovaným koučem, naplánuj výživu i podporu a dodrž časové limity a bezpečnostní pravidla závodu.",
+        "sk": "Po dlhodobej a štruktúrovanej príprave dokonči triatlon na plnej vzdialenosti. Trénuj s kvalifikovaným trénerom, naplánuj výživu aj podporu a dodrž časové limity a bezpečnostné pravidlá pretekov.",
+        "de": "Beende nach langer, strukturierter Vorbereitung einen Triathlon über die volle Distanz. Trainiere mit qualifizierter Betreuung, plane Verpflegung und Unterstützung und halte dich an Zeitlimits und Sicherheitsregeln.",
+        "es": "Termina un triatlón de distancia completa tras una preparación larga y estructurada. Entrena con asesoramiento cualificado, planifica la nutrición y el apoyo, y respeta los tiempos límite y las normas de seguridad.",
+        "pt": "Conclui um triatlo de distância completa após uma preparação longa e estruturada. Treina com acompanhamento qualificado, planeia a alimentação e o apoio, e respeita os tempos limite e as regras de segurança."
+      }
+    },
+    {
+      "id": "p093",
+      "category": "physical",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "The 100K Ultra",
+        "cs": "Ultramaraton na 100 km",
+        "sk": "Ultrabeh na 100 km",
+        "de": "Der 100-km-Ultra",
+        "es": "El ultra de 100 km",
+        "pt": "O ultra de 100 km"
+      },
+      "description": {
+        "en": "Complete an organized 100 km ultra after building your mileage over time. Use a qualified training plan, arrange crew support, and follow the course and medical safety rules.",
+        "cs": "Absolvuj organizovaný ultramaraton na 100 km po postupném navyšování kilometráže. Drž se kvalifikovaného tréninkového plánu, zajisti si podporu týmu a dodrž pravidla trasy i zdravotní bezpečnosti.",
+        "sk": "Absolvuj organizovaný ultrabeh na 100 km po postupnom zvyšovaní kilometáže. Drž sa kvalifikovaného tréningového plánu, zaisti si podporu tímu a dodrž pravidlá trate aj zdravotnej bezpečnosti.",
+        "de": "Absolviere einen organisierten 100-km-Ultra, nachdem du deinen Trainingsumfang über längere Zeit gesteigert hast. Nutze einen qualifizierten Trainingsplan, organisiere Crew-Unterstützung und halte dich an Strecken- und Sicherheitsregeln.",
+        "es": "Completa un ultra organizado de 100 km tras aumentar el volumen de entrenamiento gradualmente. Sigue un plan cualificado, organiza apoyo de equipo y respeta las normas del recorrido y de seguridad médica.",
+        "pt": "Completa um ultra organizado de 100 km depois de aumentares gradualmente o volume de treino. Segue um plano qualificado, organiza apoio da equipa e respeita as regras do percurso e de segurança médica."
+      }
+    },
+    {
+      "id": "p094",
+      "category": "physical",
+      "difficulty": "batShitCrazy",
+      "title": {
+        "en": "Twenty-Four Hours on Foot",
+        "cs": "Čtyřiadvacet hodin na nohou",
+        "sk": "Dvadsaťštyri hodín na nohách",
+        "de": "24 Stunden auf den Beinen",
+        "es": "Veinticuatro horas en marcha",
+        "pt": "Vinte e quatro horas em movimento"
+      },
+      "description": {
+        "en": "Take part in a sanctioned 24-hour run or walk event. Build up with long sessions, plan food and hydration with your coach, arrange support, and stop if your health is at risk.",
+        "cs": "Zúčastni se oficiálního 24hodinového běžeckého nebo chodeckého závodu. Připravuj se dlouhými tréninky, naplánuj jídlo i pití s trenérem, zajisti si podporu a skonči, pokud bude ohrožené tvoje zdraví.",
+        "sk": "Zúčastni sa oficiálnych 24-hodinových bežeckých alebo chodeckých pretekov. Pripravuj sa dlhými tréningmi, naplánuj jedlo aj pitie s trénerom, zaisti si podporu a skonči, ak bude ohrozené tvoje zdravie.",
+        "de": "Nimm an einem offiziellen 24-Stunden-Lauf oder -Geh-Event teil. Bereite dich mit langen Einheiten vor, plane Essen und Trinken mit deiner Betreuung, organisiere Unterstützung und hör auf, wenn deine Gesundheit gefährdet ist.",
+        "es": "Participa en una prueba oficial de carrera o caminata de 24 horas. Prepárate con sesiones largas, planifica comida e hidratación con tu entrenador, organiza apoyo y para si tu salud corre peligro.",
+        "pt": "Participa numa prova oficial de corrida ou caminhada de 24 horas. Prepara-te com sessões longas, planeia a alimentação e hidratação com o teu treinador, organiza apoio e para se a tua saúde estiver em risco."
+      }
     }
   ],
   "questlines": [
